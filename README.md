@@ -23,7 +23,7 @@ I exported via the plugin shown in the guide. But for the first few attempts, it
 
 
 
-# Screenshots Of The Design
+# A Screenshot Of The Design
 
-![alt text](image.png)
-![alt text](image-1.png)
+<img width="846" height="295" alt="Ekran görüntüsü 2026-12-18 002540" src="https://github.com/user-attachments/assets/3220d9ce-eb4a-49e1-8606-83d67d592e4d" />
+
